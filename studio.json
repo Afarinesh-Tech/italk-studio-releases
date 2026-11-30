@@ -1,12 +1,12 @@
 {
-  "version": "0.4.7",
-  "build": "0.4.7+f925b28",
+  "version": "0.4.8",
+  "build": "0.4.8+2666940",
   "date": "2026-11-30",
-  "notes": "- «صدای برنامه» همیشه در کارت «صدا»ی زبانه‌ی «پخش» دیده می‌شود و همه‌ی دستگاه‌های صدای رایانه (صدای کارت کپچر، کارت صدای USB، میکروفون) را هم فهرست می‌کند؛ لازم نیست اول برای منبع دستگاه صدا تعیین شود.",
+  "notes": "- ویرایشگر تازه‌ی دعا: فهرست دعاها با جستجو؛ هر عبارت یک کارت با متن عربی (همان‌طور که روی نمایشگر دیده می‌شود) و ترجمه؛ رنگی کردن کلمه‌ها با انتخاب آن‌ها؛ افزودن یکجای متن؛ ذخیره با Ctrl+S؛ «بازگشت به متن اصلی» برای دعاهای آماده‌ی ویرایش‌شده؛ برنامه‌ها و پشتیبان.\n- متن دعاها دست نمی‌خورد مگر همان بخشی که ویرایش می‌کنید؛ دعاهای آماده هرگز تغییر نمی‌کنند و نسخه‌ی اصلی همیشه برمی‌گردد.\n- دکمه‌ی «ویرایش» در زبانه‌ی «دعا» دوباره ویرایشگر را باز می‌کند (پنهان می‌ماند یا هنگام روشن بودن خروجی دعا بسته می‌شد).",
   "urls": [
-    "https://github.com/Afarinesh-Tech/italk-studio-releases/releases/download/v0.4.7/italk-studio-0.4.7-setup.exe"
+    "https://github.com/Afarinesh-Tech/italk-studio-releases/releases/download/v0.4.8/italk-studio-0.4.8-setup.exe"
   ],
-  "size": 169897171,
-  "sha256": "4c528c2e73307939e0fb0e15310e1d1f0280f5e32dcd41c71ef4af0669875bdb",
-  "sig": "kiwCBio4OBTEGyhn/WxQPibQ86DfJe5iVEElUBB9GboIQ5qfnhq+YC6xIvNxX2PKcdqUx13YMl2UxPpOsMcVCw=="
+  "size": 169904261,
+  "sha256": "389f78a22b9258d010984a7a9cde49bb8bf05da62536eae8a6cc9d61dee13fe4",
+  "sig": "1sHGT6j6W1iI2X4yVdUOqAq0yUYt5qs9BV/cqnnG+RJJdpJzyZigTeyGVSDRbhhKHTznA4vS33r9n8T7A/vEAw=="
 }
