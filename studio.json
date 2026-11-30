@@ -1,12 +1,12 @@
 {
-  "version": "0.4.6",
-  "build": "0.4.6+5a8a56d",
+  "version": "0.4.7",
+  "build": "0.4.7+f925b28",
   "date": "2026-11-30",
-  "notes": "- صدای برنامه جدا از تصویر (مثل OBS): در زبانه‌ی «پخش»، کارت «صدا» ← «صدای برنامه». می‌شود فیلم یا لوگو روی آنتن باشد و صدای سالن همچنان از کارت کپچر پخش شود؛ یا صدای کارت کپچر و صدای فیلم با هم.\n- نمایشگر صدا پیش از پخش همان صدایی را نشان می‌دهد که روی آنتن می‌رود.",
+  "notes": "- «صدای برنامه» همیشه در کارت «صدا»ی زبانه‌ی «پخش» دیده می‌شود و همه‌ی دستگاه‌های صدای رایانه (صدای کارت کپچر، کارت صدای USB، میکروفون) را هم فهرست می‌کند؛ لازم نیست اول برای منبع دستگاه صدا تعیین شود.",
   "urls": [
-    "https://github.com/Afarinesh-Tech/italk-studio-releases/releases/download/v0.4.6/italk-studio-0.4.6-setup.exe"
+    "https://github.com/Afarinesh-Tech/italk-studio-releases/releases/download/v0.4.7/italk-studio-0.4.7-setup.exe"
   ],
-  "size": 169904308,
-  "sha256": "fc9d5c4d5dffdcfec597521175775d06d4dfe959e4a14452efe03c21762f5232",
-  "sig": "7WYK0CxClveZVkwyNginU3mm5kKzkQeCpVjlq3QcEklFOxPqNDfK0wgKo/kIplReaU8i6AdscK3k0SwspUufDQ=="
+  "size": 169897171,
+  "sha256": "4c528c2e73307939e0fb0e15310e1d1f0280f5e32dcd41c71ef4af0669875bdb",
+  "sig": "kiwCBio4OBTEGyhn/WxQPibQ86DfJe5iVEElUBB9GboIQ5qfnhq+YC6xIvNxX2PKcdqUx13YMl2UxPpOsMcVCw=="
 }
