@@ -1,12 +1,12 @@
 {
-  "version": "0.4.5",
-  "build": "0.4.5+92972e1",
+  "version": "0.4.6",
+  "build": "0.4.6+5a8a56d",
   "date": "2026-11-30",
-  "notes": "- تصویر برنامه مستقیم از کارت کپچر می‌آید، روان و بی‌تأخیر (مثل OBS)؛ کندی رمزگذار دیگر مانیتور را عقب نمی‌اندازد.\n- ارتباط با سوئیچر AVMatrix دیگر ضبط خود سوئیچر را به هم نمی‌زند.\n- برنامه در هیچ حالتی قفل نمی‌ماند؛ اگر موتور گیر کند خودش دوباره راه می‌افتد و ضبط ادامه می‌یابد.\n- چند خطای ضبط و پخش برطرف شد (فهرست پخش ناخوانا، توقف‌های هم‌زمان، دیسک ضبط کند، عقب ماندن پخش).\n- چت italk: عکس، استیکر و «در حال نوشتن».\n- به‌روزرسانی داخلی: نسخه‌های بعدی خودکار پیدا و دریافت می‌شوند؛ نصب فقط با دکمه‌ی «نصب»، و هرگز وسط پخش یا ضبط.",
+  "notes": "- صدای برنامه جدا از تصویر (مثل OBS): در زبانه‌ی «پخش»، کارت «صدا» ← «صدای برنامه». می‌شود فیلم یا لوگو روی آنتن باشد و صدای سالن همچنان از کارت کپچر پخش شود؛ یا صدای کارت کپچر و صدای فیلم با هم.\n- نمایشگر صدا پیش از پخش همان صدایی را نشان می‌دهد که روی آنتن می‌رود.",
   "urls": [
-    "https://github.com/Afarinesh-Tech/italk-studio-releases/releases/download/v0.4.5/italk-studio-0.4.5-setup.exe"
+    "https://github.com/Afarinesh-Tech/italk-studio-releases/releases/download/v0.4.6/italk-studio-0.4.6-setup.exe"
   ],
-  "size": 169905994,
-  "sha256": "a99da58054a69468be312fd04d4aa064bdc7a4fcda5ae4a8f495edd8569e5df4",
-  "sig": "r0c0ULeL9J1yiWgMxCRrrk8P53SE17mymFDudAQHDFVPxK3HGt6Dnvf2hH0kseqGWWmfEQz8RWaqqUF+2G+IAQ=="
+  "size": 169904308,
+  "sha256": "fc9d5c4d5dffdcfec597521175775d06d4dfe959e4a14452efe03c21762f5232",
+  "sig": "7WYK0CxClveZVkwyNginU3mm5kKzkQeCpVjlq3QcEklFOxPqNDfK0wgKo/kIplReaU8i6AdscK3k0SwspUufDQ=="
 }
